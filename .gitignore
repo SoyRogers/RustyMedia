@@ -1,0 +1,7 @@
+/target/
+*.bgra
+.thumbs/
+CONTINUAR-OPENCODE.md
+ESTADO-OPENCODE.md
+directlook.toml
+*.zip

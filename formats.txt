@@ -1,0 +1,3 @@
+Video=mp4 m4v mov mkv webm avi wmv mpg mpeg ts m2ts mts 3gp mxf m2t vob mod tod m2v m1v mpv y4m apv 3g2 3gp2 3gpp asf divx flv f4v h264 h265 hevc mpegts mpeg4 mp4v mp2v mpe mpv2 ogv rm rmvb vro wmv3
+Audio=mp3 wav wave bwf aif aiff mp2 m4a aac flac ogg opus wma ac3 aacp adts alac amr ape au caf dts eac3 m4b mka mpa oga ra wv
+Imagen=jpg jpeg jfif jpe png apng gif bmp dib ico cur webp avif heic heif tif tiff svg svgz tga psd dds exr hdr jxl qoi pbm pgm ppm pnm wdp jxr arw cr2 cr3 crw dng erf kdc mef mos mrw nef nrw orf pef raf raw rw2 rwl sr2 srf srw x3f
