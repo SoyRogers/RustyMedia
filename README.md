@@ -3,7 +3,6 @@
 > Tu biblioteca multimedia, rápida, privada y bajo tu control.
 
 <p align="center">
-  <a href="https://github.com/SoyRogers/RustyMedia/actions/workflows/build.yml"><img src="docs/badge-build-release.svg" alt="Build and Release"></a>
   <a href="https://github.com/SoyRogers/RustyMedia/releases/latest"><img src="docs/badge-latest-release.svg" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea44f" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4?logo=windows" alt="Windows 10/11">
